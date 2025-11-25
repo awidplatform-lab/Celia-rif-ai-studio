@@ -1,0 +1,5 @@
+{
+  "name": "Celia Rif AI Studio",
+  "description": "Professional AI Image Editor using Gemini 2.5 Flash to transform images with natural language prompts.",
+  "requestFramePermissions": []
+}
